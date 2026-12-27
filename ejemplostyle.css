@@ -1,0 +1,97 @@
+.tite{
+    font-size: 80px;
+    color: aqua;
+    box-shadow: 70px 50px  30px  rgb(16, 232, 247) ;
+}
+
+
+
+
+
+body {
+    background-color: #000000;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.tite {
+    font-size: 45px;
+    color: aqua;
+    text-align: center;
+    
+    margin-bottom: 40px;
+}
+
+.fuente1 {
+    text-align: center;
+    font-size: 22px;
+    color: white;
+    margin-bottom: 40px;
+    
+}
+
+.subtitulo {
+    
+    color: aqua;
+    font-size: 40px;
+    margin-bottom: 25px;
+    box-shadow: 0px 30px  30px  rgb(16, 232, 247) ;
+    
+    width: fit-content;
+    text-align: center;
+    margin: 0 auto 40px ;
+    
+    
+    
+}
+
+.lista {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    max-width: 1000px;
+    margin: auto;
+    padding: 0;
+    list-style-position: inside;
+}
+
+.lista li {
+    background-color: #1c2935;
+    padding: 22px;
+    border: 1px solid #00e5ff;
+    border-radius: 12px;
+    color: aqua;
+    font-size: 18px;
+    box-shadow: 0 0 10px rgba(0, 229, 255, 0.15);
+    transition: 0.3s;
+}
+
+.lista li:hover {
+    transform: translateY(-5px);
+    background-color: #263b4d;
+    box-shadow: 0 0 15px aqua;
+}
+
+.lista a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.lista a:hover {
+    color: aqua;
+}
+
+@media (max-width: 600px) {
+    .lista {
+        grid-template-columns: 1fr;
+    }
+
+    .tite {
+        font-size: 32px;
+    }
+
+    .fuente1 {
+        font-size: 18px;
+    }
+}
